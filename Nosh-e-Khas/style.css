@@ -1,0 +1,1039 @@
+* {
+    margin: 0;
+    padding: 0;
+    width: auto;
+}
+
+body {
+    background-color:  #7A0B0B;
+ 
+}
+
+body{ 
+    background-image: url(background.jpg);
+    background-attachment:fixed ;
+    height: 100%;
+    width: 100%;
+    background-size:  100%;
+    background-position:center;
+    background-repeat: no-repeat;
+    margin:0px;
+    padding:0px;
+    border-radius: 20px;
+    
+    
+}
+body:hover 
+{
+    background-image: url(background.jpg); 
+    box-shadow: 0 0 100px gold;
+    transition: all 5s ease-in-out;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color:#6D0000;  
+    color: #FFD700;
+    position: sticky;
+    top: 0px;
+    z-index: 9999;
+}
+.underline .tab-panel {
+    background-color: #232323;
+    
+}
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    color:#DCC66C;
+
+}
+.navlinks a {
+    list-style: none;
+    margin-left: 15px;         
+    text-decoration: none;
+    /*font-size: 18px;*/
+    color:beige;
+    font-weight: 600px;
+
+}
+.navlinks a {
+    text-decoration: none;
+    padding: 10px 15px;
+    position: relative;
+    color: #C7B979;
+    font-weight: 500;
+    font-size: 20px;
+}
+
+/* underline animation */
+.navlinks a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #f18930;
+    left: 0;
+    bottom: -3px;
+    transition: 0.3s;
+}
+
+.navlinks a:hover::after,
+.navlinks a.active::after {
+    width: 100%;
+}
+
+/* active link color */
+.navlinks a.active {
+    color: #FFD700;
+}
+
+a {
+    color: #421f16;
+    font-size: large;
+    text-transform: none;
+    font-size: 20px;
+    
+}
+#line {
+    text-align: center;
+    font-size: 35px;
+    font-weight: bolder;
+    justify-content: center;
+    display: flex;
+    background-color: #C7B979;
+    color: #8E1616;
+}
+.nosh {
+    color: #DCC66C;
+    display: flex;
+    justify-content:space-evenly;
+    text-align: left;
+    font-size: larger;
+}
+.nosh img {
+    width: 300px;
+    display: inline-block;
+    width: 400px;
+    border: 100px;
+    border-radius: 10%;
+    margin: 30px;
+
+}
+.parah {
+    font-size: 20px;
+}
+
+pre {
+    font-size: larger;
+    font-style: italic;
+    font-display: initial;
+    font-size-adjust: initial;
+    justify-content: center;
+    display: inline-block;
+    text-align: center;
+}
+
+span {
+    text-align: center;
+    font-size: 35px;
+    font-weight: bolder;
+    justify-content: center;
+    display: flex;
+    background-color: #C29F5C;
+    color:#8E1616;
+}
+.section-title {
+    display: flex;
+    justify-content:right;
+    font-size: 35px;
+    font-weight: bolder;
+    text-decoration:none;
+}
+a {
+    font-weight: bolder;
+    font-size: 25px;
+    margin-top: 10px;
+    color:#111;
+    
+}
+.dish-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: #cfa64a;       /* charcoal */
+    margin-bottom: 10px;
+    text-align: center;
+}
+.menu-flip-grid {
+    display: flex;
+    justify-content: space-around;
+    border: 50%;
+    margin-top: 0;
+    margin-bottom: 50px;
+}
+.flip-card {
+  width: 260px;
+  height: 260px;
+  perspective: 1000px; /* Enables 3D effect */
+
+}
+
+.flip-inner {
+  width: 100%;
+  height: 100%;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-inner {
+    transform: rotateY(180deg);
+}
+
+/* Front & Back Sides */
+.flip-front, .flip-back {
+  position: absolute;
+  width: 300px;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 20%;
+  overflow: hidden;
+}
+
+/* Front Side (Image) */
+.flip-front img {
+  width: 400px;
+  height: 100%;
+}
+
+/* Back Side (Details) */
+.flip-back {
+  background: #111;
+  color: #cfa64a;
+  transform: rotateY(180deg);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Montserrat', sans-serif;
+  padding: 0px;
+  text-align: center;
+  margin: 0;
+}
+li {
+    list-style-type: none;
+}
+
+.footer {
+
+    text-align: center;
+    display: inline-flex;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.top-title {
+    font-size: 25px;
+}
+
+footer{
+    background-color:#8E1616;
+    background-color: #6D0000;
+    color: #C7B979;
+    
+}
+.container {
+    width: 1140px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+}
+.footer {
+    background-color: #111;
+    width: 33.3%;
+}
+h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+.footer-content {
+    width: 190px;
+    margin: auto;
+    padding: 7px;
+}
+.list {
+    padding: 0;
+}
+.list li {
+    width: auto;
+    text-align: center;
+    list-style: none;
+    padding: 7px;
+    position: relative;
+    font-size: small;
+}
+.list li::before{
+    content: '';
+    position: absolute;
+    transform: translate(-50%,-50%);
+    left: 50%;
+    top: 100%;
+    width: 0;
+    height: 2px;
+    background: #f18930;
+    transition-duration: .5s;
+}
+.list li:hover::before{
+    width: 70px;
+
+}
+.social-icons{
+    text-align: center;
+    padding: 0;
+}
+.socail-icons li{
+    display: inline-block;
+    text-align: center;
+    padding: 5px;
+}
+.social-icons i{
+    color: white;
+    font-size: 25px;
+}
+a{
+    text-decoration: none;
+    font-size: 21px;
+
+}
+a:hover{
+    color: #cfa64a;
+    
+}
+.social-icons i:hover{
+    color: black;
+}
+.bottom-bar{
+    background-color: #C7B979;
+    text-align: center;
+    
+    color: #232323;
+    font-size: 20px;
+
+}
+.opening {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: bolder;
+    color: goldenrod;
+}
+#openhours {
+    background-color:#6D0000;
+    text-align: center;
+    font-weight: bolder;
+    font-size: larger;
+
+}
+
+/* About Us Page */
+
+body{ 
+ 
+   
+    background-attachment:fixed ;
+    height: 100%;
+    width: 100%;
+    background-size:  100%;
+    background-position:center;
+    background-repeat: no-repeat;
+    margin:0px;
+    padding:0px;
+    border-radius: 20px;
+    
+    
+}
+.subheading {
+    text-align: center;
+    font-size: 35px;
+    margin-top: 20px;
+}
+
+.about-section
+ {
+    margin-top: 120px;
+    color: #FFD700;
+   text-align: center;
+    position: relative;
+    z-index: 1000;
+    font-size: 50px;
+   text-shadow: 0 0 10px gold;
+}
+
+.intro
+{ color: #FFD700;
+    font-size: 30px;
+    /* text-shadow: 0 0 10px gold; */
+    display: flex;
+    justify-content: center;
+    width: 90%;
+    text-align: center;
+    margin:100px;
+    position: relative;
+
+
+}
+.introduction
+{
+    margin-top: 50px;
+    position: absolute;
+    text-align: center;
+    margin-left: 300px;
+    justify-content: center;
+    text-shadow: 0 0 10px gold;
+    
+
+}
+.intro-image {
+    width: 350px;     
+    height: 350px; 
+    border-radius: 5px;
+    box-shadow: gold 0 0 5px;
+    transition: all 1s ease-in-out;
+   
+      
+}
+.intro-image:hover
+{
+    transform: scale(1.15);
+    box-shadow: 0 0 15px gold;
+
+}
+
+.history
+{
+    text-align: left;
+    display:flex;
+    color: #FFD700;
+    position: relative;
+    justify-content: center;
+    margin: 100px;
+}
+.history-text
+{
+
+    font-size: 30px;
+    margin-top: 100px;
+    margin-right: 100px;
+    align-items: center;
+    text-align: center;
+
+}
+.hist
+{
+    margin-right: 500px;
+    position: absolute;
+    color:#FFD700;
+    margin-bottom: 150px;
+    text-shadow: 0 0 10px;
+    font-size: 35px;
+
+}
+.history-image 
+{
+    height: 350px;
+    margin-right: 80px;
+    border-radius: 10px;
+    box-shadow: gold 0 0 10px;
+    transition: all 1s ease-in-out;
+
+}
+.history-image:hover
+{
+    transform: scale(1.15);
+    
+   box-shadow: 0 0 20px gold;
+}
+
+.mv
+{
+    
+    text-align: left;
+    margin:100px;
+    display: flex;
+    color: goldenrod;
+    justify-content: center
+}
+.mv-head{
+    color: #FFD700;
+    position:absolute;
+    font-size: 35px;
+    margin-left: 400px;
+    text-shadow: 0 0 10px;
+    text-align: center;
+    
+} 
+.mv-image
+{
+  margin-top: 10px;
+  margin-right: 100px;
+  /*width: 250;*/
+    height: 400px;
+    border-radius: 10px;
+    box-shadow: gold 0 0 10px;
+    transition: all 1s ease-in-out;
+}
+.mv-image img:hover
+{
+    transform: scale(1.15);
+    
+   box-shadow: 0 0 100px gold;
+}
+.mv-text
+{
+   
+    color: #FFD700;
+    font-size: 25px;
+    text-align: center;
+    width: 50%;
+    line-height: 1;
+    
+    margin-top: 50px;
+
+}
+
+.view{
+    color: #FFD700;
+    font-size: 35px;
+    margin-top: 80px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 50px;
+    text-align: center;
+  
+}
+.review
+{
+    display: flex;
+    color: goldenrod;
+    justify-content: center;
+  
+
+}
+.customer-review
+{
+     width: auto;
+    height: auto;
+    margin: 60px;
+  
+   
+}
+.review p{
+    font-size: 20px;
+    margin: 20px;
+    margin-bottom: 100px;
+    padding: 20px;
+    width: 400px;
+    height: 150px;
+    text-align: center;
+    box-shadow: gold 0 0 10px;
+    border-radius: 10px;
+    /* text-shadow: 0 0 5px gold; */
+    transition: all 1s ease-in-out;
+    background-color: black;
+}
+.review p:hover
+{
+    transform: scale(1.05);
+    
+   box-shadow: 0 0 100px gold;
+}
+.name
+{
+    text-shadow: 5px -5px 20px gold;
+}
+/* ============================ */
+/*          FAQ SECTION         */
+/* ============================ */
+
+.faq-section {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.faq-heading {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.faq-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.faq-item {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #584b4b;
+    position: relative;
+}
+
+/* Hide the actual checkbox */
+.faq-checkbox {
+    display: none;
+}
+
+/* FAQ QUESTION DESIGN */
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 20px;
+    background: #8E1616;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+    color: #FFD700;
+    font-size: larger;
+}
+
+/* Plus Icon */
+.faq-icon {
+    font-size: 1.5rem;
+    transition: 0.3s ease;
+}
+/* ANSWER AREA */
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 20px;
+    background: beige;
+    transition: max-height 0.4s ease, padding 0.3s ease;
+    font-size: larger;
+    color: maroon;
+    text-align: center;
+}
+.faq-answer p {
+    margin: 0;
+    padding-bottom: 20px;
+}
+
+/* When checkbox is checked → open answer */
+.faq-checkbox:checked ~ .faq-answer {
+    max-height: 200px;
+    padding-top: 15px;
+}
+/* Change + to - when open */
+.faq-checkbox:checked + .faq-question .faq-icon {
+    transform: rotate(45deg);
+}
+
+/* Gallery */
+h1
+{
+    margin: 50px;
+    text-align: center;
+    color: #FFD700;
+    font-size: 45px;
+}
+h2
+{
+
+    text-align: center;
+    color: #FFD700;
+    font-size: 30px;
+    text-shadow: 0 0 25px goldenrod;
+}
+h3 {
+    font-size: 35px;
+    text-shadow: none;
+    color: #FFD700;
+}
+.up
+{
+    margin-top: 50px;
+    color: #FFD700;
+    font-size: 28px;
+    text-shadow: 0 0 5px ;
+    margin-left: 100px;
+    margin-right: 100px;
+    text-align: center;
+    margin-bottom: 100px;
+
+}
+.line
+{
+   background-color: goldenrod;
+   color: #FFD700;
+    margin-top: 10px;
+    height: 3px;
+
+
+}
+.line:hover
+{
+    box-shadow: 0 0 50px gold;
+    transition: all 0.5s ease-in-out;
+     
+    background-color: black;
+   
+    
+
+}
+.tabs input[type="radio"]:checked + label
+{
+    background-color: goldenrod;
+    color: black;
+    box-shadow: 0 0 100px;
+    transition: all 0.5s ease-in-out;
+    
+}
+ .tabs input[type="radio"]
+{
+    
+    display: none;
+    
+} 
+.tabs input[type="radio"]:checked ~ .tab-panel
+{
+    
+    display: none;
+    
+} 
+.tabs label
+{
+    
+    border-radius: 5px;
+    padding:10px ;
+    margin:10px;
+    background-color: black;
+    color: goldenrod;
+    font-size: 20px;
+    text-shadow: 0 0 5px gold;
+    box-shadow: 0 0 10px gold;
+}
+.tabs label:hover
+{
+     box-shadow: 0 0 100px gold;
+    background-color: rgb(228, 165, 5);
+   text-decoration: underline ;
+    color: black;
+    transition: all 0.5s ease-in-out;
+  }
+#interior:checked ~ #interior-content,
+#celebrity:checked ~ #celebrity-content,
+#staff:checked ~ #staff-content,
+#exterior:checked ~ #exterior-content
+{
+    display: block;
+   
+}
+.tab-panel
+{
+    display: block;
+   color: #FFD700;
+    font-size: 30px;
+    text-shadow: 0 0 5px gold;
+    margin: 20px;
+    text-align: center;
+
+}
+.tab-panel img
+{
+    margin-top: 30px;
+    width: 300px;
+    margin: 20px;
+    border-radius:10px ;
+    box-shadow: 0 0 20px gold;
+    transition: all 0.5s ease-in-out;
+
+    
+
+}
+.tab-panel img:hover
+{
+    transform: scale(1.1);
+    box-shadow: 0 0 100px gold;
+}
+
+
+/* Menu Page */
+
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    scroll-margin-top: 120px;
+}
+nav ul {
+    display: inline-block;
+    justify-content: space-evenly;
+    background-color: #5A0202;
+
+}
+nav li {
+    display: inline-block;
+    justify-content: space-evenly;
+
+}
+.scroll{
+    margin: 145px;
+    margin-left: 153.5px;
+    text-align: center;
+    color: #F9E8A0;
+
+}
+.herosection {
+    background-image: url(logo.png);
+    background-size: cover;                   /* full screen */
+    background-position: center;              /* center the image */
+    background-repeat: no-repeat;             /* stop repeating */
+    background-attachment: fixed; 
+}
+.cuisine {
+    text-align: center;
+    justify-content: center;
+    background-color:#8E1616;
+    justify-content: space-evenly;
+    height: 50px;
+    font-size: large;
+}
+.pkmenu {
+    font-size: 35px;
+    text-align: center;
+    color: #FFD700;
+}
+.pkmenu img {
+    display: inline-block;
+    justify-content: center;
+    height: 50px;
+}
+/* Main section title */
+.menu-title {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 10px;
+    color: #FFD700;
+    font-weight: 700;
+    position: sticky;
+    top: 20px;
+    z-index: 9999;
+
+}
+
+/* Category title */
+.category-title {
+    font-size: 35px;
+    margin: 40px 0 15px;
+    color:#ff8800;
+    text-align: left;
+    padding-left: 0%;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Grid container */
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 30px;
+    padding: 0 8%;
+    max-width: 1100px;     /* controls overall width */
+    margin: 0 auto;        /* centers the grid */
+    width: 100%;
+}
+
+/* Card */
+.menu-card {
+    background:maroon;
+    padding: 18px;
+    border-radius: 18px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover animation */
+.menu-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Card image */
+.menu-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 12px;
+}
+
+/* Dish title */
+.menu-card h3 {
+    margin-bottom: 7px;
+    color: #f18930;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+/* Description */
+.menu-card p {
+    font-size: 20px;
+    color: #f18930;
+    line-height: 1.5;
+}
+
+/* Section title */
+.main-heading {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.decript {
+    text-align: center;
+    font-size: 20px;
+    color: #ff8800;
+}
+
+/* Category titles */
+.Cuisine-Title {
+    font-size: 40px;
+    margin-top: 30px;
+    color: goldenrod;
+    border-left: 4px ;
+    padding-left: 10px;
+    text-align: center;
+}
+
+/* Container for each group of items */
+.items {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Box for each dish */
+.box {
+    background: maroon;
+    padding: 15px;
+    width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Images */
+.box img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+/* Food title */
+.box h4 {
+    margin: 10px 0 5px;
+}
+
+/* Price styling */
+.box p:last-child {
+    font-weight: bold;
+    color: #ff8800;
+}
+.details {
+    text-align: center;
+    font-size: 20px;
+    color: goldenrod;
+    text-transform: capitalize;
+}
+.price {
+    text-align: center;
+    font-size: 20px;
+    color: #ff8800;
+}
+
+
+/*Offers Page*/
+
+.spacial-heading {
+    color:#FFD700;
+    text-align: center;
+    justify-content: center;
+    font-weight: bolder;
+    
+}
+.title {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: #FFD700;
+    font-weight: bolder;
+    font-size: 30px;
+}
+
+.offer-title {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: #FFD700;
+    font-weight: bolder;
+    font-size: 30px;
+    
+
+}
+.offer-heading {
+    color:#FFD700;
+    text-align: center;
+    justify-content: center;
+    
+}
+
+.offer-container {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 40px;
+    padding: 30px 100px;
+}
+.offer-card {
+    background: #5A0202;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    color: #F9E8A0;
+}
+.offer-card img {
+    width: 100%;
+    height: 230px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+.offer-card h2 {
+    margin: 15px 0 10px;
+    font-size: 26px;
+}
+
+.offer-card p {
+    font-size: 18px;
+}
+
+.price {
+    display: block;
+    margin-top: 10px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #5A0202;
+}
+    /* Mobile */
+@media (max-width: 600px) {
+    .menu-card img {
+        height: 150px;
+
+    }
+}
